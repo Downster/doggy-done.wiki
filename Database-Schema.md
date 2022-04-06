@@ -17,20 +17,33 @@
 
 ### Dog
 * Id Primary key, INTEGER, not null
-* owner_id Foreign Key, INTEGER, not null
+* owner_id Foreign Key references user.id, INTEGER, not null
 * name STRING, not null, max length 35
-* breed STRING, not null, max length 35
+* breed_id Foreign Key references breed.id, INTEGER, not null
 * photo STRING
+
+### Breed
+* Id Primary key, INTEGER, not null
+* name STRING max length 30
 
 ### Task
 * Id Primary key, INTEGER, not null
-* owner_id Foreign Key, INTEGER, not null
-* dog_id Foreign Key, INTEGER
+* owner_id Foreign Key references user.id, INTEGER, not null
+* dog_id Foreign Key references dog.id, INTEGER
 * detail, STRING, not null
-* notes, Text, not null
-* priority, INTEGER, not null
+* priority_id, Foreign Key, INTEGER, default lowest priority
 * due_date, DATETIME
 * completed, BOOLEAN, not null
+
+### Note
+* Id Primary key, INTEGER, not null
+* owner_id Foreign Key references user.id, INTEGER, not null
+* task_id Foreign Key references task.id, INTEGER, not null
+* text 
+
+### Priority
+* Id Primary key, INTEGER, not null
+* name STRING, max length 10
 
 ### Lists
 * Id Primary key, INTEGER, not null

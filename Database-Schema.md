@@ -20,7 +20,7 @@
 * owner_id Foreign Key, INTEGER, not null
 * name STRING, not null, max length 35
 * breed STRING, not null, max length 35
-* photo STRING, not null
+* photo STRING
 
 ### Task
 * Id Primary key, INTEGER, not null

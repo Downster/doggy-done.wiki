@@ -21,3 +21,22 @@
 
 
 # Tasks
+
+* As a logged in user, I want to be able to have autocomplete for frequent tasks so I don't have to type them out every time.
+* As a logged in user, I want to be able to search for tasks, so I don't have to find them in a long task list
+* As a logged in user, I want to be able to create, update, and delete tasks, so I can track the things I need to do for my dog
+* As a logged in user, I want to be able to create a list, to store similar tasks, so I can have similar tasks in one place
+* As a logged in user, I want to be able to add a completion date and time to a task so I know when it has to be completed by
+
+# Home page
+
+* As a logged in user on the home page I would like to be able to see what tasks are overdue, and which tasks have been completed
+* As a logged in user on the home page I would like to be able to navigate to all my tasks and lists easily and with little effort
+* As a logged in user on the home page I would like to be able to login easily with a button on the top right in my navbar
+* As a logged in user on the home page I would like to be able to logout easily with a button on the top right in my navbar
+* As a logged in user on the home page I would like to be able access my user settings so I can update my information if needed
+* As a logged in user on the home page I would like to be able to see my dogs, so I can create tasks for each dog
+
+
+# Bonus feature
+* As a logged in user I would like to be able to customize my background so the app feels like home

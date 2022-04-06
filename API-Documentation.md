@@ -2,9 +2,12 @@
 
 * GET /tasks 
 > Displays all to-dos
-* POST /tasks --Add new task
-* POST /tasks/:id/delete --Delete a specific task
-* POST /tasks/:id/edit --Edit task by id
+* POST /tasks 
+> Add new task
+* POST /tasks/:id/delete 
+> Delete a specific task
+* POST /tasks/:id/edit 
+> Edit task by id
 
 
 ### Notes Routes:

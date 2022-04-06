@@ -20,6 +20,19 @@
 ### Task
 * Id Primary key, INTEGER, not null
 * owner_id Foreign Key, INTEGER, not null
-* dog_id Foreign Key, INTEGER, not null
+* dog_id Foreign Key, INTEGER
 * detail, STRING, not null
-* notes, STRING, not null
+* notes, Text, not null
+* priority, INTEGER, not null
+* due_date, DATETIME
+
+### Lists
+* Id Primary key, INTEGER, not null
+* name, unique, STRING, not null, max length 35
+* completed, BOOLEAN, not null
+
+### TaskList - Join table for Tasks and lists
+* Id Primary key, INTEGER, not null
+* task_id, Foreign Key, INTEGER, not null
+* list_id, Foreign Key, INTEGER, not null
+

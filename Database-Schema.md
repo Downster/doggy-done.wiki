@@ -30,11 +30,13 @@
 * notes, Text, not null
 * priority, INTEGER, not null
 * due_date, DATETIME
+* completed, BOOLEAN, not null
 
 ### Lists
 * Id Primary key, INTEGER, not null
+* owner_id, Foreign Key, Integer, not null
 * name, unique, STRING, not null, max length 35
-* completed, BOOLEAN, not null
+
 
 ### TaskList - Join table for Tasks and lists
 * Id Primary key, INTEGER, not null

@@ -1,4 +1,9 @@
-#Tables
+# Database Diagram
+![](https://i.imgur.com/0KOodKB.png)
+
+
+
+# Tables
 
 ### User
 * Id Primary key, INTEGER, not null

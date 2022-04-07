@@ -1,6 +1,6 @@
 # User Stories
-### Sign up
-* Create 
+## Sign up
+### Create 
 ** * As an unregistered user, I want to be able to sign up for a website via the sign up link, when I'm on that sign up page, I would like to add my first name, last name, email, username, and password
 ***When I'm on the /signup page:
 ****When I provide valid data on the sign-up for:

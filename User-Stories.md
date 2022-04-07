@@ -4,11 +4,11 @@
 * As an unregistered user, I want to be able to sign up for a website via the sign up link, when I'm on that sign up page, I would like to add my first name, last name, email, username, and password
 * When I'm on the /signup page:
    * When I provide valid data on the sign-up for:
-*****I would like the website to log me in upon a successful completion.
-*****I would like confirmation that my new account has been created successfully
-*****I would like to be redirected to the home page
-****When I enter invalid information in the signup form:
-*****I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+   * I would like the website to log me in upon a successful completion.
+   * I would like confirmation that my new account has been created successfully
+   * I would like to be redirected to the home page
+   * When I enter invalid information in the signup form:
+   * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
 ******So that I can try again without needing to refill forms I entered valid data into.
 
 ** As an unregistered user, I want to be able to sign up for a website via the sign up link, when I'm on that sign up page, I would like to add my first name, last name, email, username, and password

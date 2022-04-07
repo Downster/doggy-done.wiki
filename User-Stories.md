@@ -1,9 +1,9 @@
 # User Stories
 ## Sign up
 ### Create 
-** * As an unregistered user, I want to be able to sign up for a website via the sign up link, when I'm on that sign up page, I would like to add my first name, last name, email, username, and password
-***When I'm on the /signup page:
-****When I provide valid data on the sign-up for:
+* As an unregistered user, I want to be able to sign up for a website via the sign up link, when I'm on that sign up page, I would like to add my first name, last name, email, username, and password
+* When I'm on the /signup page:
+* * When I provide valid data on the sign-up for:
 *****I would like the website to log me in upon a successful completion.
 *****I would like confirmation that my new account has been created successfully
 *****I would like to be redirected to the home page

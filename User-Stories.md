@@ -18,24 +18,24 @@
 ### Delete
 * As an unregistered user I should be able to cancel an impending sign up by accessing a functioning cancel button
 
+##Sign in
 
 ### Login
-* I would like to be able to login via the login form.
+* As a registered user, I would like to be able to login via the login form.
 * When I'm on the login page I would like to enter my username and password and have the website log me in
 * When I use invalid data I would like the website to inform me of what fields I filled out incorrectly, and store my previously input values, aside from my password
 
+### Log Out
+* As a logged in user, I want to be able to log out with an easy to find log out button
+* I can log out of my account and be redirected to the homepage while I am on any page of the website.
 
 ### Demo User
 * As an unregistered user, I would like button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
 * When I'm on either the /signup or /login pages: I can click on a Demo User button that will grant me privileges that a normal user has so I can test out the website
-### Log Out
 
-* As a logged in user, I want to be able to log out with an easy to find log out button
-* I can log out of my account and be redirected to the homepage while I am on any page of the website.
 
 
 ## Tasks
-
 * As a logged in user, I want to be able to have autocomplete for frequent tasks so I don't have to type them out every time.
 * As a logged in user, I want to be able to search for tasks, so I don't have to find them in a long task list
 * As a logged in user, I want to be able to create, update, and delete tasks, so I can track the things I need to do for my dog

@@ -18,7 +18,7 @@
 ### Delete
 * As an unregistered user I should be able to cancel an impending sign up by accessing a functioning cancel button
 
-## Sign in
+## Sign in/Sign Out
 
 ### Login
 * As a registered user, I would like to be able to login via the login form.

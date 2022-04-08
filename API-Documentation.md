@@ -14,5 +14,8 @@
 * GET /app
 * POST /users/logout
 
+### Task
+* GET /tasks
+* POST /tasks
 
 

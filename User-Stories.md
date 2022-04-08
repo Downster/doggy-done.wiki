@@ -33,14 +33,33 @@
 * As an unregistered user, I would like button on both the /signup and /login pages to allow me to visit the site as a guest without signing up or logging in.
 * When I'm on either the /signup or /login pages: I can click on a Demo User button that will grant me privileges that a normal user has so I can test out the website
 
-
-
 ## Tasks
-* As a logged in user, I want to be able to have autocomplete for frequent tasks so I don't have to type them out every time.
-* As a logged in user, I want to be able to search for tasks, so I don't have to find them in a long task list
-* As a logged in user, I want to be able to create, update, and delete tasks, so I can track the things I need to do for my dog
-* As a logged in user, I want to be able to create a list, to store similar tasks, so I can have similar tasks in one place
+
+### Create Tasks
+* As a logged in user, I want to be able to create so I can track the things I need to do for my dog
+  * I want to be able to have autocomplete for frequent tasks so I don't have to type them out every time
+As a logged in user, I want to be able to create a list, to store similar tasks, so I can have similar tasks in one place
+
+### Update/Edit Tasks
+* As a logged in user, I want to be able edit the title of the task and list items within that task if necessary, via an easily accessible "edit" button.
+* As a logged in user, I want my edits to persist after clicking a "submit" button
+* As a logged in user, I want confirmation that my edits were received and applied by the app with a "success" notification
 * As a logged in user, I want to be able to add a completion date and time to a task so I know when it has to be completed by
+  * I want to be able to add a completion date to the task at the time of initial task creation or go back and edit/add a completion date at a later time
+  * After committing/saving my edits, I want my home page to be displayed, where I can see all of my tasks for the day
+
+### Read/View Tasks
+* As a logged in user, I want to see my tasks for the day
+* As a logged in user, I want to access the edit button to edit an existing tab
+* As a logged in user, I want to access the create button to add a task
+* As a logged in user, I want to click on any individual task to view additional information/notes about the task
+* As a logged in user, I want to be able to search for tasks, so I don't have to find them in a long task list
+
+### Delete Tasks
+* As a logged in user, I want to be able to delete an individual task
+* As a logged in user, I wan to be able to delete an entire list 
+  * I want to have a warning notice pop up before my decision to delete a task or list is committed 
+
 
 # Home page
 

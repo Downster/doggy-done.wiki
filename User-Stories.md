@@ -10,7 +10,7 @@
    * When I enter invalid information in the signup form:
      * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
        * So that I can try again without needing to refill forms I entered valid data into.
-## Update
+### Update
 * N/a as an unregistered user
 ### Read/View
 * As an unregistered user I should be able to see the sign up form after clicking the sign-up link
@@ -34,7 +34,7 @@
 * I can log out of my account and be redirected to the homepage while I am on any page of the website.
 
 
-# Tasks
+## Tasks
 
 * As a logged in user, I want to be able to have autocomplete for frequent tasks so I don't have to type them out every time.
 * As a logged in user, I want to be able to search for tasks, so I don't have to find them in a long task list

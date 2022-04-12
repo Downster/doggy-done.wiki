@@ -7,9 +7,12 @@
 
 ### Notes
 * GET /tasks/:taskId/notes
+* GET /notes/:noteId
 * POST /tasks/:taskId/notes
 
 ### List
-* GET /tasks/list
-* POST /tasks/list
+* GET /lists
+* GET /lists/:listId
+* POST /lists
+* POST /lists/:listId
 

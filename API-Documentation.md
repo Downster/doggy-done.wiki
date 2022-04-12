@@ -16,3 +16,8 @@
 * POST /lists
 * POST /lists/:listId/tasks  ??
 
+## Dog
+
+* GET /users/:userId/dogs
+* POST /users/:userId/dogs
+

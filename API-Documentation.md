@@ -5,10 +5,6 @@
 * GET /tasks
 * POST /tasks
 
-### Notes
-* GET /tasks/:taskId/notes
-* GET /notes/:noteId
-* POST /tasks/:taskId/notes
 
 ### List
 * GET /lists

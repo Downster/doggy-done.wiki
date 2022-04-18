@@ -10,7 +10,6 @@ Welcome to the doggy-done wiki!
 ### Dogs
 * dogs are associated with an owner
 * dogs have a name, basic info such as breed, etc.
-* owners (users) can upload a photo of their dog, because what is a dog website without photos of the dogs??
 * dogs can be associated with tasks (e.g. Take Fluffertons to the vet)
 
 ### Tasks
@@ -20,12 +19,13 @@ Welcome to the doggy-done wiki!
 * Tasks can be completed or incomplete
 * Tasks have a priority
 * Tasks can be trashed 
+* Tasks can be sorted by due date, completed, or overdue
 
 ### Lists
-* Consist of one or more tasks (implementation via join table)
+* Consist of one or more tasks 
 * Users can add tasks directly "to" lists from the UI
-* Lists can be sorted by priority, task due date, ( bonus drag and drop?)
 
-### Contacts
-* Users can add/remove contacts
-* Bonus: users can give Doggie Dos to their contacts (these would show up in inbox)
+### Search
+* Users can search for tasks and quickly view the details of associated tasks
+
+
